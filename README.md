@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola 👋 Soy Valentina
 
-<!--
-**Valp206/Valp206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱📝 Actualmente estoy aprendiendo Diseño y Programación de Soluciones de Software   
+📊 Me interesa aprender cosas nuevas todos los días 
+💻 Estoy construyendo mis primeros proyectos  
+📍 Medellín, Colombia  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 En este momento estoy trabajando en:
+
+- Lectura de libro "UML"
+- Entender mejor Git y GitHub
+- Crear pequeños proyectos prácticos
+- Dar Solucion y Desarrollo a las Actividades de ZULU
+- Tutorial 73 Logica de programacion de ZULU 
+
+---
+
+## 👑✨ Mi objetivo
+
+Convertirme en una profesional con pensamiento lógico fuerte y habilidades en análisis.
+
+Gracias por visitar mi perfil 💛🏎️💨🏁
